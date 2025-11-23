@@ -1,0 +1,26 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    // "rootDir": "./src",
+    // "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "commonjs",
+    "target": "esnext",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+   
+    "outDir": "dist",
+    "types": [],
+    
+    // Recommended Options
+    "strict": true,
+    
+    "skipLibCheck": true,
+
+  },
+  "include": ["tests"]
+
+}
